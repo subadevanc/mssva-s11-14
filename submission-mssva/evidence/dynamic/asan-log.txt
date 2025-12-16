@@ -1,0 +1,5 @@
+ERROR: AddressSanitizer: heap-buffer-overflow
+READ of size 4 in __asan_memcpy
+Location: memory.c:process_record
+Mode: FAST_MODE enabled
+Impact: Memory corruption and crash

@@ -1,0 +1,9 @@
+good.bin
+- Valid header
+- record_count = 1
+- payload length = 3
+
+bad.bin
+- Malformed header
+- record_count = 65535
+- No valid records
